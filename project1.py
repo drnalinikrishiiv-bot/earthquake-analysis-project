@@ -7,7 +7,7 @@ import re
 
 # PATH CONFIGURATION 
 
-BASE_PATH = "/"
+BASE_PATH = "data"
 
 # Create directory if it does not exist
 os.makedirs(BASE_PATH, exist_ok=True)
